@@ -1,4 +1,6 @@
 Weather Prediction with Python and Machine Learning
+
+
 This project builds a time-series machine learning pipeline in Python to forecast tomorrow's maximum temperature using historical weather data and a Ridge Regression model.
 Project Workflow
 1. Data Setup and Loading
